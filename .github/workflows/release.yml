@@ -1,0 +1,12 @@
+name: Release
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Releasing $GITHUB_SHA triggered by $GITHUB_EVENT_NAME / $GITHUB_ACTOR"
